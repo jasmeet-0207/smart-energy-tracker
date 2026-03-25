@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Smart Energy Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>⚡ Smart Energy Dashboard</h1>
+
+<div class="menu">
+
+<a href="add-energy.html">Add Energy</a>
+<a href="report.html">View Report</a>
+<a href="appliances.html">Manage Appliances</a>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h2>Total Energy</h2>
+<p id="totalEnergy">0 kWh</p>
+</div>
+
+<div class="card">
+<h2>Total Cost</h2>
+<p id="totalBill">₹0</p>
+</div>
+
+<div class="card">
+<h2>Total Appliances Used</h2>
+<p id="totalDevices">0</p>
+</div>
+
+</div>
+
+<h2>Energy Usage Table</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Appliance</th>
+<th>Hours Used</th>
+<th>Energy (kWh)</th>
+<th>Cost (₹)</th>
+</tr>
+</thead>
+
+<tbody id="energyTable"></tbody>
+
+</table>
+
+<h2>Energy Usage Chart</h2>
+
+<canvas id="energyChart"></canvas>
+
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Energy Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Smart Energy Consumption Tracker</h1>
+
+<p>Track and monitor your electricity usage.</p>
+
+<a href="dashboard.html">
+<button>View Dashboard</button>
+</a>
+
+<a href="add-energy.html">
+<button>Add Energy Data</button>
+</a>
+
+</body>
+</html>
