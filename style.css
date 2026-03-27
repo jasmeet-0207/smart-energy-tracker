@@ -1,93 +1,113 @@
-body{
-
-font-family: Arial;
-margin:40px;
-
-background: linear-gradient(135deg,#cfd9df,#e2ebf0);
-
-color:black;
-font-weight:bold;
-
+body {
+background: radial-gradient(circle, #0a0f1c, #1b14a2);
+color:rgb(51, 45, 45);
+}
+#threeContainer canvas {
+filter: blur(1px) brightness(1.2);
 }
 
-h1{
-
+/* Glow text */
+h1 {
 text-align:center;
-font-size:40px;
-
+font-size:32px;
+text-shadow: 0 0 20px #00f0ff;
 }
 
-.menu{
+/* Make UI float above 3D */
+body {
+position: relative;
+z-index: 1;
+}
 
+.cards, table, canvas, .menu {
+position: relative;
+z-index: 2;
+}
+
+/* Menu */
+.menu {
 text-align:center;
-margin-bottom:30px;
-
+margin-bottom:20px;
 }
 
-.menu a{
-
+.menu a, .menu button {
 margin:10px;
 padding:10px 20px;
+border-radius:8px;
+border:none;
 background:#4da3ff;
 color:black;
-border-radius:6px;
-text-decoration:none;
-
+font-weight:bold;
+cursor:pointer;
 }
 
-.cards{
-
+/* Cards */
+.cards {
 display:flex;
 justify-content:space-around;
-margin-bottom:30px;
-
 }
 
-.card{
-
-background:white;
-padding:25px;
-width:200px;
+.card {
+padding:20px;
 border-radius:15px;
-box-shadow:0px 5px 20px rgba(0,0,0,0.2);
+background:white;
 text-align:center;
-
+box-shadow:0 0 20px #4da3ff;
+transition:0.3s;
 }
 
-.card p{
-
-font-size:24px;
-
+.card:hover {
+transform:scale(1.1);
 }
 
-table{
-
+/* Table */
+table {
 width:100%;
 background:white;
 border-collapse:collapse;
-margin-top:20px;
-
+color:black;
 }
 
-th{
-
+th {
 background:#4da3ff;
-padding:12px;
-
+padding:10px;
+color:white;
 }
 
-td{
-
-padding:12px;
+td {
+padding:10px;
 text-align:center;
-
+font-weight:bold;
 }
 
-canvas{
-
+/* Chart */
+canvas {
 background:white;
 padding:20px;
-border-radius:10px;
 margin-top:20px;
+border-radius:10px;
+}
 
+/* DARK MODE */
+.dark {
+background:#121212;
+color:white;
+}
+
+.dark .card {
+background:#1e1e1e;
+color:white;
+}
+
+.dark table {
+background:#1e1e1e;
+color:white;
+}
+
+.dark th {
+background:#444;
+}
+
+.dark td {
+color:white;
 }
